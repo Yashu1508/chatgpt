@@ -1,0 +1,61 @@
+.sidebar{
+    padding: 20px 10px;
+    height: 100vh;
+    overflow: auto;
+    background: var(--background-color);
+    color: var(--color);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: start;
+    cursor: pointer;
+    font-size: 20px;
+    scrollbar-width: none;
+}
+
+.sidebar svg{
+    width: 30px;
+    height: 30px;
+    color: var(--color);
+}
+
+#ham {
+    margin-left: 7px;
+}
+
+.newchat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: rgb(171, 176, 180);
+    padding: 10px;
+    border-radius: 25px;
+    transition: all 0.2s;
+}
+
+.recent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    border-radius: 25px;
+    transition: all 0.2s;
+
+}
+
+.newchat:hover{
+    background: rgb(128, 133, 134);
+}
+
+
+.recent:hover{
+    background: rgb(128, 133, 134);
+}
+
+@media (max-width: 600px) {
+    .sidebar{
+        display: none;
+    }
+}
